@@ -1,0 +1,56 @@
+{
+  "name": "worldforge-3d-skills",
+  "version": "0.1.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "description": "Modular, fault-tolerant 3D world & asset production skills for AI agents: from Gate 0 planning and multi-provider asset generation to Blender 4.2/5.x physics QA, cinema rendering, Three.js Web3D, and Godot/Unity/Unreal export.",
+  "skills": [
+    {
+      "name": "3d-director",
+      "path": "skills/3d-director",
+      "role": "orchestrator",
+      "description": "Front-door 3D project orchestrator: environment doctor, Gate 0 5-dimension project contract, 3-stage director review gates, and sub-skill routing."
+    },
+    {
+      "name": "3d-world-genesis",
+      "path": "skills/3d-world-genesis",
+      "role": "world-base",
+      "description": "Compile real-world GIS (OSM/DEM) or procedural/studio maps into a unified SpatialIR terrain, water, road network, and parcel contract."
+    },
+    {
+      "name": "3d-asset-forge",
+      "path": "skills/3d-asset-forge",
+      "role": "assets",
+      "description": "Screen-space pixel budget gate, multi-provider capability routing (Poly Haven CC0, Hunyuan 3D, Tripo, Meshy, Scenario, local OSS, custom plugins), and Blender normalization."
+    },
+    {
+      "name": "3d-scene-assembly",
+      "path": "skills/3d-scene-assembly",
+      "role": "assembly",
+      "description": "7-layer namespace isolation (L00-L60) for parallel multi-agent scene building plus zero-callback native keyframe baking."
+    },
+    {
+      "name": "3d-physics-qa",
+      "path": "skills/3d-physics-qa",
+      "role": "qa",
+      "description": "Fail-closed 2-layer physics & asset QA gate: world BVH grounding/clearance, quaternion trap detection, realistic/scifi/game presets, and GLB round-trip verification."
+    },
+    {
+      "name": "3d-target-cinema",
+      "path": "skills/3d-target-cinema",
+      "role": "delivery-cinema",
+      "description": "Cinema delivery pipeline: C2 smooth camera metrics, music beat sync, chunked detached rendering with disk watchdog, EXR passes, and 3-pack MP4 export."
+    },
+    {
+      "name": "3d-target-webgame",
+      "path": "skills/3d-target-webgame",
+      "role": "delivery-web",
+      "description": "Web3D & interactive showcase pipeline: Three.js / WebGPU viewer scaffolding, glTF budget analysis, and headless browser WebGL QA."
+    },
+    {
+      "name": "3d-target-engine",
+      "path": "skills/3d-target-engine",
+      "role": "delivery-engine",
+      "description": "Game engine export presets for Godot 4, Unity, and Unreal: collision meshes, welded LODs, roughness preservation, and automated round-trip gate."
+    }
+  ]
+}

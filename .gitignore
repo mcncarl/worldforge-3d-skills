@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+work/
+.env
+.env.*
+*.blend1
+*.blend2
+*.part
+.DS_Store
+node_modules/

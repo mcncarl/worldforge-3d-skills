@@ -1,0 +1,16 @@
+{
+  "name": "worldforge-3d-skills",
+  "version": "0.1.0",
+  "description": "Extensible, fault-tolerant 3D production skills & shared kernel for AI coding agents (Blender 4.2/5.x, Three.js, Godot/Unity/Unreal, multi-provider 3D generation).",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "skills": [
+    "skills/3d-director",
+    "skills/3d-world-genesis",
+    "skills/3d-asset-forge",
+    "skills/3d-scene-assembly",
+    "skills/3d-physics-qa",
+    "skills/3d-target-cinema",
+    "skills/3d-target-webgame",
+    "skills/3d-target-engine"
+  ]
+}
